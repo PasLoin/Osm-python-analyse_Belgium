@@ -617,6 +617,14 @@
   },
   {
     "date": "2026-12-01",
+    "filename": "01_12_2026_brussels_capital_region.pbf",
+    "url": "https://github.com/PasLoin/Osm-python-analyse_Belgium/releases/download/history/01_12_2026_brussels_capital_region.pbf",
+    "release_url": "https://github.com/PasLoin/Osm-python-analyse_Belgium/releases/download/history/01_12_2026_brussels_capital_region.pbf",
+    "size_bytes": 34902282,
+    "type": "snapshot"
+  },
+  {
+    "date": "2026-12-01",
     "filename": "Brussels-daily.pbf",
     "url": "https://github.com/PasLoin/Osm-python-analyse_Belgium/releases/download/daily/Brussels-daily.pbf",
     "release_url": "https://github.com/PasLoin/Osm-python-analyse_Belgium/releases/download/daily/Brussels-daily.pbf",
