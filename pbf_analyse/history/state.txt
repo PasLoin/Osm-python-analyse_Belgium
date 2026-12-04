@@ -1,12 +1,14 @@
 {
-  "source": "openstreetmap.org (diffs horaires)",
-  "replication_url": "https://planet.openstreetmap.org/replication/hour/",
-  "sequence_number": 124702,
-  "timestamp": "2026-12-04T05:00:00Z",
-  "base_source": "SliceOSM",
-  "base_timestamp": "2026-12-04T01:18:18Z",
-  "diffs_applied": 5,
-  "size_bytes": 31917282,
+  "uuid": "b9a3b3d0-9d24-47c2-a70c-02192de77b3f",
+  "timestamp": "2026-12-04T05:28:20Z",
+  "size_bytes": 47484273,
+  "elapsed": 128.877727516,
+  "bbox": [
+    50.749369,
+    4.202947,
+    50.94491,
+    4.512645
+  ],
   "boundary_relation": 54094,
   "boundary_poly_url": "https://raw.githubusercontent.com/PasLoin/Osm-python-analyse_Belgium/main/pbf_analyse/54094.poly",
   "buffer_meters": 100
