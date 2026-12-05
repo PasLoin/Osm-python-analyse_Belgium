@@ -1,14 +1,10 @@
 {
-  "uuid": "4db03c7d-bebc-4b49-b364-59f677f9a4a0",
-  "timestamp": "2026-12-05T01:51:01Z",
-  "size_bytes": 47493515,
-  "elapsed": 133.925061229,
-  "bbox": [
-    50.749369,
-    4.202947,
-    50.94491,
-    4.512645
-  ],
+  "source": "openstreetmap.fr (backup)",
+  "replication_url": "https://download.openstreetmap.fr/replication/europe/belgium/brussels_capital_region/minute/",
+  "sequence_number": 7401423,
+  "base_sequence_number": 7401420,
+  "timestamp": "2026-12-05T01:58:06Z",
+  "size_bytes": 33656736,
   "boundary_relation": 54094,
   "boundary_poly_url": "https://raw.githubusercontent.com/PasLoin/Osm-python-analyse_Belgium/main/pbf_analyse/54094.poly",
   "buffer_meters": 100
