@@ -1,8 +1,8 @@
 {
-  "uuid": "f4d8d26f-0ffc-4a88-970c-864c8fd62669",
-  "timestamp": "2026-12-16T11:48:46Z",
-  "size_bytes": 47561728,
-  "elapsed": 154.190542809,
+  "uuid": "656ceb4d-4e0e-46cd-b55e-ea3c0257421d",
+  "timestamp": "2026-12-17T06:18:34Z",
+  "size_bytes": 47563978,
+  "elapsed": 138.354252371,
   "bbox": [
     50.749369,
     4.202947,
