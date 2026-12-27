@@ -624,11 +624,11 @@
     "type": "snapshot"
   },
   {
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "filename": "Brussels-daily.pbf",
     "url": "https://github.com/PasLoin/Osm-python-analyse_Belgium/releases/download/daily/Brussels-daily.pbf",
     "release_url": "https://github.com/PasLoin/Osm-python-analyse_Belgium/releases/download/daily/Brussels-daily.pbf",
-    "size_bytes": 32005553,
+    "size_bytes": 32010878,
     "type": "daily"
   }
 ]
