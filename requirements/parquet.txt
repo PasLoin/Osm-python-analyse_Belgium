@@ -1,2 +1,2 @@
-duckdb==2.0.0
+duckdb==2.0.1
 quackosm==0.20.0
